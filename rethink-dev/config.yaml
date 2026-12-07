@@ -1,6 +1,6 @@
 # Add-on identity
 name: Rethink (dev)
-version: '0.1.5-cv50v6'
+version: '0.1.5-cv50v6.2'
 slug: rethink_dev
 description: Rethink built from theNorr/rethink f-v7-f-washer-dryer (LG CV50V6S2EE support). Run instead of Rethink, never alongside it.
 url: https://github.com/anszom/rethink
